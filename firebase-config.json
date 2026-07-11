@@ -1,0 +1,14 @@
+{
+    "version": "2",
+    "projectNumber": "1012303670158",
+    "projectId": "shreesh-exe",
+    "appId": "1:1012303670158:web:a65b307b295aa60f1992df",
+    "realtimeDatabaseInstanceUri": "",
+    "realtimeDatabaseUrl": "",
+    "storageBucket": "shreesh-exe.firebasestorage.app",
+    "locationId": "",
+    "apiKey": "YOUR_FIREBASE_WEB_API_KEY",
+    "authDomain": "shreesh-exe.firebaseapp.com",
+    "messagingSenderId": "1012303670158",
+    "measurementId": "G-0VV18JB35V"
+}
