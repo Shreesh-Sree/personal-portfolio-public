@@ -3,7 +3,7 @@ import { createStaticSupabaseClient } from "@/lib/supabase/static";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     const supabase = createStaticSupabaseClient();
-    const baseUrl = "https://shreesh-sree.dev";
+    const baseUrl = "https://shreesh.algoqx.tech";
 
     // Fetch projects
     const { data: projects } = await supabase
