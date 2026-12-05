@@ -1,4 +1,4 @@
-# 🚀 Brutal Performance Audit: shreesh-sree.dev (Local)
+# 🚀 Brutal Performance Audit: shreesh.algoqx.tech (Local)
 
 **Date**: 2026-01-13
 **Auditor**: Antigravity (Automated Agent)
