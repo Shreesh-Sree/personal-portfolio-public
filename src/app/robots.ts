@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
             allow: "/",
             disallow: "/admin/",
         },
-        sitemap: "https://shreesh-sree.dev/sitemap.xml",
+        sitemap: "https://shreesh.algoqx.tech/sitemap.xml",
     };
 }
