@@ -43,7 +43,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://shreesh-sree.dev"),
+  metadataBase: new URL("https://shreesh.algoqx.tech"),
   title: {
     default: "Shreesh",
     template: "%s | Shreesh",
@@ -76,12 +76,12 @@ export const metadata: Metadata = {
     apple: "/icos.png",
   },
   alternates: {
-    canonical: "https://shreesh-sree.dev",
+    canonical: "https://shreesh.algoqx.tech",
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://shreesh-sree.dev",
+    url: "https://shreesh.algoqx.tech",
     siteName: "Shreesh",
     title: "Shreesh",
     description: "Developer. Building things that resist settling.",
